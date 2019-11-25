@@ -7,3 +7,4 @@ Azure在找node.js的入口點，應該是找app.js，或是找pakeage.json用np
 
 2.
 要怎麼在Azure上安裝套件?
+https://www.youtube.com/watch?v=BA0XsiWOTrA&list=PL5S9BJ3mvUsLOHCcKJXLe-rX58qrnb546&index=7
