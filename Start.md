@@ -7,4 +7,17 @@ Azure在找node.js的入口點，應該是找app.js，或是找pakeage.json用np
 
 2.
 要怎麼在Azure上安裝套件?
+https://docs.microsoft.com/zh-tw/azure/app-service/deploy-local-git
+看起來是，如果是Azure支援的語言，他會幫我自動build並裝library，
+所以像nodejs的話，就要放package.json讓他去找，他才會npm install 跟 npm start，
+其他語言也類似，網站裡有寫各種語言要auto build的話要有哪些檔案才行，
+他auto build貌似是透過 Kudu
+To get automatic builds from Azure App Service Kudu build server, make sure that your repository root has the correct files in your project.
+
+如果是Azure不支援的語言呢?
+就要自己寫docker image，自己在docker image裡決定自己要怎麼build，
+然後告訴App service要去call 什麼指令來跑我的image
+ 
+3.
+影片教學
 https://www.youtube.com/watch?v=BA0XsiWOTrA&list=PL5S9BJ3mvUsLOHCcKJXLe-rX58qrnb546&index=7
