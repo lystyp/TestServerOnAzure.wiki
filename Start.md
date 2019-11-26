@@ -24,3 +24,11 @@ https://www.youtube.com/watch?v=BA0XsiWOTrA&list=PL5S9BJ3mvUsLOHCcKJXLe-rX58qrnb
 
 4.
 Deployment Slot只有S1以上的plan才有，先跳過吧
+版本控管，可在新版舊版之間切換
+
+5.
+喔喔喔!
+configuration那邊可以設一些環境變數!!
+像帳號密碼之類就可以丟那邊了
+每個不同的Deployment Slot都有自己的環境變數
+https://docs.microsoft.com/zh-tw/azure/app-service/containers/configure-language-nodejs#access-environment-variables
