@@ -32,3 +32,7 @@ configuration那邊可以設一些環境變數!!
 像帳號密碼之類就可以丟那邊了
 切換Deployment Slot的時候，有的環境變數是每個slot各自有自己的(像不同的DB路徑，DEV or stage)，有的是全部slot共用就好了(像是token之類)，這可以自己選要哪個設定
 https://docs.microsoft.com/zh-tw/azure/app-service/containers/configure-language-nodejs#access-environment-variables
+
+6.
+Advanced Tool 那邊就可以看一些，VM的資訊，像是環境變數啦，log啦之類
+還可以用cmd進VM做事情
