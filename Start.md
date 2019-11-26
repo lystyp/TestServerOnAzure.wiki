@@ -21,3 +21,6 @@ To get automatic builds from Azure App Service Kudu build server, make sure that
 3.
 影片教學
 https://www.youtube.com/watch?v=BA0XsiWOTrA&list=PL5S9BJ3mvUsLOHCcKJXLe-rX58qrnb546&index=7
+
+4.
+Deployment Slot只有S1以上的plan才有，先跳過吧
