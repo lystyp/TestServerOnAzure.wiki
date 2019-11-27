@@ -43,4 +43,5 @@ Advanced Tool 那邊就可以看一些，VM的資訊，像是環境變數啦，l
 
 7.
 Azure綁SQL，SQL的架構是微軟的SQL server，
-有一大堆SQL的功用，但我其實都不太懂
+有一大堆SQL的功用，但我其實都不太懂，
+先研究到底要怎麼串DB吧
