@@ -40,3 +40,7 @@ https://docs.microsoft.com/zh-tw/azure/app-service/containers/configure-language
 https://www.youtube.com/watch?v=YZnHueAZniI&list=PL5S9BJ3mvUsLOHCcKJXLe-rX58qrnb546&index=16
 Advanced Tool 那邊就可以看一些，VM的資訊，像是環境變數啦，log啦之類
 還可以用cmd進VM做事情
+
+7.
+Azure綁SQL，SQL的架構是微軟的SQL server，
+有一大堆SQL的功用，但我其實都不太懂
