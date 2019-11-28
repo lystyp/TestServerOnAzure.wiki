@@ -58,12 +58,23 @@ Azure其實也有支援mongo DB和MySQL之類，Mongo DB還沒研究，MySQL好�
 9.
 Nodejs with SQL server教學
 https://www.microsoft.com/en-us/sql-server/developer-get-started/node/windows
-對了第一次剛弄好code push到Azure上卻build失敗，推測可能是因為SQL server太久沒用pause了，導致連不上之類，
+對了第一次剛弄好code push到Azure上卻build失敗，推測可能是因為SQL server太久沒用pause了，導致要建立連線就先error了，
 第二次再push一次一模一樣的code就可以了
+好發生一個問題
+ConnectionError: Server requires encryption, set 'encrypt' config option to true.
+可以連server了，但連線失敗，
+loot at this 
+https://github.com/strongloop/loopback-next/issues/1934
 
 10.
 SQL一般操作都是跟網頁一樣發一個request裡面夾帶指令給SQL server，接著等他的response，
 比較潮的用法是用Sequelize ORM
 那啥呢?這個
 https://www.liaoxuefeng.com/wiki/1022910821149312/1101571555324224
+
+11.
+App service的log，
+可用SSH進CMD，
+路徑:/home/LogFiles
+每天都有兩份log，檔名有default那份就包含 app service的log
 
