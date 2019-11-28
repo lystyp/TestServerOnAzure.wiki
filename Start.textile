@@ -63,7 +63,7 @@ https://www.microsoft.com/en-us/sql-server/developer-get-started/node/windows
 好發生一個問題
 ConnectionError: Server requires encryption, set 'encrypt' config option to true.
 可以連server了，但連線失敗，
-loot at this 
+look at this 
 https://github.com/strongloop/loopback-next/issues/1934
 
 10.
