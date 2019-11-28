@@ -54,3 +54,7 @@ Azure綁SQL，SQL的架構是微軟的SQL server，
 因為SQL server預設防火牆有擋IP，只有允許的人可以連，
 要把自己的IP給加進去，但公司好像會因為proxy問題不能連QQ
 Azure其實也有支援mongo DB和MySQL之類，Mongo DB還沒研究，MySQL好像要用建一個VM來跑
+
+9.
+Nodejs with 地端SQL server教學
+https://www.microsoft.com/en-us/sql-server/developer-get-started/node/windows
