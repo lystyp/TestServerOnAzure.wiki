@@ -43,5 +43,14 @@ Advanced Tool 那邊就可以看一些，VM的資訊，像是環境變數啦，l
 
 7.
 Azure綁SQL，SQL的架構是微軟的SQL server，
-有一大堆SQL的功用，但我其實都不太懂，
+有一大堆SQL的功用，
+像是架主server跟次要資料庫啦，複製資料庫啦，資料庫掛了要啟用備份資料庫啦之類的....
+但我其實都不太懂，
 先研究到底要怎麼串DB吧
+
+8.
+好，如果要用SQL server在地端弄一弄再同步到雲端，還要裝地端的SQL server，麻煩!
+我直接在Azure上建SQL server，用他的Query editor來編輯就好了，
+因為SQL server預設防火牆有擋IP，只有允許的人可以連，
+要把自己的IP給加進去，但公司好像會因為proxy問題不能連QQ
+Azure其實也有支援mongo DB和MySQL之類，Mongo DB還沒研究，MySQL好像要用建一個VM來跑
