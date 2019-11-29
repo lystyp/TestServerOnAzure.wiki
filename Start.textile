@@ -89,3 +89,8 @@ App service的log，
 13.
 !!!!!!!!!!!!!
 SQL server的密碼如果有標點符號類的字元，好像用nodejs就會一直發生登入有問題的error!!!
+
+14.
+    "mysql": "^2.17.1",	
+    "nodemon": "^1.19.3",
+這兩個library不知道誰有什麼問題，害我專案build了超級久build不好，拔掉就可以了==
