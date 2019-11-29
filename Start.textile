@@ -78,3 +78,14 @@ App service的log，
 路徑:/home/LogFiles
 每天都有兩份log，檔名有default那份就包含 app service的log
 
+12.
+有不明原因連SQL server一直timeout，但Azure SQL server明明就是online啊，
+解法:
+把參數亂改一通，
+譬如 encrypt: true拿掉，接著就會error變成別的error，
+帳號或密碼亂寫，會變登入error，
+接著再把他們全都改回對的，就可以登入了，不知道為什麼
+
+13.
+!!!!!!!!!!!!!
+SQL server的密碼如果有標點符號類的字元，好像用nodejs就會一直發生登入有問題的error!!!
