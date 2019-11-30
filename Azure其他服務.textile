@@ -1,4 +1,5 @@
 ---------------------
+https://www.youtube.com/watch?v=6yjAniutgxo&list=PL5S9BJ3mvUsLOHCcKJXLe-rX58qrnb546&index=23
 About storage
 1.Blob
 存Binary資料用，可以看成是一個雲端儲存空間，但是用code來讀取寫入之類
