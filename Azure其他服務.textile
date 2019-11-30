@@ -1,0 +1,16 @@
+---------------------
+About storage
+1.Blob
+存Binary資料用，可以看成是一個雲端儲存空間，但是用code來讀取寫入之類
+
+2.File
+比較像一個雲端硬碟吧，類似那種外接硬碟的感覺，支援SMB協定
+
+3.Table
+NO SQL的PAAS服務，有另外一個更多功能的no sql服務是，Azuere的cosmos DB(mongo db好像就包在這底下)
+
+4.Queue
+Message queue，不知道在幹嘛用的，等念到nsg queue再研究
+
+5.VM DISK
+----------------------------
