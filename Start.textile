@@ -94,3 +94,7 @@ SQL server的密碼如果有標點符號類的字元，好像用nodejs就會一�
     "mysql": "^2.17.1",	
     "nodemon": "^1.19.3",
 這兩個library不知道誰有什麼問題，害我專案build了超級久build不好，拔掉就可以了==
+
+15.
+App service連DB時，如果DB是從paused恢復到online，app會依值query error，要重啟app才會恢復正常(可能重連DB也可?)，
+這不知道是為什麼
